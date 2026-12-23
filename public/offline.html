@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#242321" />
+    <title>You're offline — Jibens</title>
+    <style>
+      body {
+        display: grid;
+        min-height: 100vh;
+        margin: 0;
+        place-items: center;
+        background: #f8f7f4;
+        color: #262522;
+        font: 16px/1.5 system-ui, sans-serif;
+        text-align: center;
+      }
+      main { max-width: 28rem; padding: 2rem; }
+      h1 { font-family: Georgia, serif; }
+      button {
+        border: 0;
+        border-radius: 999px;
+        padding: 0.75rem 1.25rem;
+        background: #262522;
+        color: white;
+        font: inherit;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>You're offline</h1>
+      <p>Reconnect to the internet to browse the Jibens collection and place an order.</p>
+      <button onclick="location.reload()">Try again</button>
+    </main>
+  </body>
+</html>

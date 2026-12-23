@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Jibens — Everyday clothing",
+  "short_name": "Jibens",
+  "description": "Discover the Jibens clothing collection and order online.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8f7f4",
+  "theme_color": "#242321",
+  "icons": [
+    {
+      "src": "/jibens-logo.jpg",
+      "sizes": "720x720",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
